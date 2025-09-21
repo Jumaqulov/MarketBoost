@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MarketBoost – Elevate your store</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    integrity="sha512-p9EnPrUHdmmT1qpJMY3JyXvZWyBOxMPhJsZ8YVr6O6qt9Wi7oeRvV4xsIE3vXIA/3c8orw3AyBC5E++T3OhtDQ=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+
+<body>
+  <!-- Navigation -->
+  <header class="header">
+    <div class="container nav">
+      <a href="#" class="logo">
+        <!-- Simple logo composed of two stylised bars -->
+        <span class="logo-mark"></span>
+        <span class="logo-name">MarketBoost</span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#how">How it works</a>
+        <a href="#solutions">Solutions</a>
+        <a href="#steps">Steps</a>
+        <a href="#partners">Partners</a>
+        <a href="#testimonials">Testimonials</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="#" class="btn login">Log in</a>
+        <a href="#" class="btn signup">Get started</a>
+        <button class="hamburger" id="hamburger">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="container hero-content">
+      <div class="hero-text">
+        <h1>
+          With <span class="highlight">MarketBoost</span>, your products
+          always stay <span class="highlight">on top</span>
+        </h1>
+        <p class="subtext">
+          A complete set of tools for automating self‑purchases on
+          marketplaces and boosting your store to a new level.
+        </p>
+        <div class="cta-group">
+          <a href="#" class="btn primary-btn">Try for free</a>
+          <a href="#" class="btn secondary-btn">See pricing</a>
+        </div>
+        <div class="metrics">
+          <div class="metric">
+            <span class="number" data-target="31975">0</span>
+            <span class="label">Orders processed</span>
+          </div>
+          <div class="metric">
+            <span class="number" data-target="21987">0</span>
+            <span class="label">Happy sellers</span>
+          </div>
+          <div class="metric">
+            <span class="number" data-target="1378">0</span>
+            <span class="label">Stores boosted</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-image">
+        <div class="chart-bg">
+          <!-- animated chart using CSS -->
+          <svg class="hero-chart" width="100%" height="100%" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid meet">
+            <polyline class="chart-line" points="0,250 50,230 100,200 150,170 200,190 250,120 300,100 350,60 400,80"
+              fill="none" stroke="url(#gradient)" stroke-width="4" stroke-linecap="round" />
+            <defs>
+              <linearGradient id="gradient" x1="0%" x2="100%" y1="0%" y2="0%">
+                <stop offset="0%" stop-color="var(--accent)" />
+                <stop offset="50%" stop-color="var(--secondary)" />
+                <stop offset="100%" stop-color="var(--primary)" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <!-- Decorative icons -->
+        <i class="fa-solid fa-heart heart-icon"></i>
+        <i class="fa-solid fa-star star-icon"></i>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="features" id="solutions">
+    <div class="container features-content">
+      <div class="features-graphic">
+        <div class="bars">
+          <div class="bar" style="--h: 40%;">
+            <i class="fa-solid fa-rocket"></i>
+          </div>
+          <div class="bar" style="--h: 60%;">
+            <i class="fa-solid fa-bolt"></i>
+          </div>
+          <div class="bar" style="--h: 80%;">
+            <i class="fa-solid fa-chart-line"></i>
+          </div>
+          <div class="bar" style="--h: 100%;">
+            <i class="fa-solid fa-star"></i>
+          </div>
+        </div>
+      </div>
+      <div class="features-text">
+        <h2>Capabilities</h2>
+        <p class="features-desc">
+          Automate self‑purchases, increase your store’s rating, and
+          streamline routine operations. MarketBoost ensures your goods stay
+          visible and your reputation shines.
+        </p>
+        <ul class="feature-list">
+          <li><i class="fa-solid fa-check"></i> Automated self‑purchases</li>
+          <li><i class="fa-solid fa-check"></i> Intelligent rating growth</li>
+          <li><i class="fa-solid fa-check"></i> Reputation protection</li>
+          <li><i class="fa-solid fa-check"></i> Built‑in analytics</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Problems Solved Section -->
+  <section class="problems" id="how">
+    <div class="container problems-content">
+      <div class="problems-header">
+        <h2>Problems we solve</h2>
+        <div class="tabs">
+          <span class="tab active">Growth</span>
+          <span class="tab">Automation</span>
+          <span class="tab">Reputation</span>
+          <span class="tab">Analytics</span>
+        </div>
+      </div>
+      <div class="problems-body">
+        <div class="problems-text">
+          <h3>Increase your sales volume</h3>
+          <p>
+            MarketBoost helps increase your search visibility and conversion
+            rate. We protect your seller reputation, catch competitor
+            hijackers and automate repetitive work.
+          </p>
+        </div>
+        <div class="problems-image">
+          <!-- Simple analytics graphic drawn with SVG -->
+          <div class="analytics-graphic">
+            <svg width="320" height="220" viewBox="0 0 320 220" preserveAspectRatio="xMidYMid meet">
+              <defs>
+                <linearGradient id="barGrad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="var(--primary)" />
+                  <stop offset="100%" stop-color="var(--secondary)" />
+                </linearGradient>
+                <linearGradient id="lineGrad" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0%" stop-color="var(--secondary)" />
+                  <stop offset="100%" stop-color="var(--primary)" />
+                </linearGradient>
+              </defs>
+              <!-- Bars -->
+              <rect x="40" y="120" width="40" height="80" rx="4" ry="4" fill="url(#barGrad)" />
+              <rect x="100" y="80" width="40" height="120" rx="4" ry="4" fill="url(#barGrad)" />
+              <rect x="160" y="40" width="40" height="160" rx="4" ry="4" fill="url(#barGrad)" />
+              <rect x="220" y="60" width="40" height="140" rx="4" ry="4" fill="url(#barGrad)" />
+              <!-- Line -->
+              <polyline points="40,120 120,80 180,40 240,60" fill="none" stroke="url(#lineGrad)" stroke-width="4"
+                stroke-linecap="round" />
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Steps Section -->
+  <section class="steps" id="steps">
+    <div class="container steps-content">
+      <h2>Getting started is simple</h2>
+      <div class="step-list">
+        <div class="step">
+          <div class="step-number">1</div>
+          <div class="step-info">
+            <h3>Register your account</h3>
+            <p>Create a free account and connect your marketplace.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-number">2</div>
+          <div class="step-info">
+            <h3>Fill your tasks</h3>
+            <p>
+              Define product links, keywords, and set your growth targets in a
+              few clicks.
+            </p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-number">3</div>
+          <div class="step-info">
+            <h3>Launch promotions</h3>
+            <p>
+              Sit back and watch as our system works 24/7 to boost your
+              sales and reputation.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="steps-image">
+        <div class="analytics-graphic">
+          <svg width="340" height="220" viewBox="0 0 340 220" preserveAspectRatio="xMidYMid meet">
+            <defs>
+              <linearGradient id="barGrad2" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="var(--primary)" />
+                <stop offset="100%" stop-color="var(--secondary)" />
+              </linearGradient>
+              <linearGradient id="lineGrad2" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="var(--secondary)" />
+                <stop offset="100%" stop-color="var(--primary)" />
+              </linearGradient>
+            </defs>
+            <rect x="40" y="120" width="50" height="80" rx="4" ry="4" fill="url(#barGrad2)" />
+            <rect x="110" y="80" width="50" height="120" rx="4" ry="4" fill="url(#barGrad2)" />
+            <rect x="180" y="60" width="50" height="140" rx="4" ry="4" fill="url(#barGrad2)" />
+            <rect x="250" y="40" width="50" height="160" rx="4" ry="4" fill="url(#barGrad2)" />
+            <polyline points="40,120 135,80 205,60 275,40" fill="none" stroke="url(#lineGrad2)" stroke-width="4"
+              stroke-linecap="round" />
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Partners Section -->
+  <section class="partners" id="partners">
+    <div class="container">
+      <h2>Our partners</h2>
+      <div class="partner-logos">
+        <div class="partner"><i class="fa-solid fa-store"></i> StoreCo</div>
+        <div class="partner"><i class="fa-solid fa-box-open"></i> ShipMax</div>
+        <div class="partner"><i class="fa-solid fa-warehouse"></i> WareHouse</div>
+        <div class="partner"><i class="fa-solid fa-truck"></i> LogiX</div>
+        <div class="partner"><i class="fa-solid fa-shopping-bag"></i> ShopMall</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Audience Section -->
+  <section class="audience" id="audience">
+    <div class="container">
+      <h2>Who is MarketBoost for?</h2>
+      <div class="audience-cards">
+        <div class="aud-card">
+          <div class="icon"><i class="fa-solid fa-seedling"></i></div>
+          <h3>New sellers</h3>
+          <p>Quick start and full support to help you succeed from day one.</p>
+        </div>
+        <div class="aud-card">
+          <div class="icon"><i class="fa-solid fa-chart-pie"></i></div>
+          <h3>Active sellers</h3>
+          <p>Scale up your marketplace presence and outperform competitors.</p>
+        </div>
+        <div class="aud-card">
+          <div class="icon"><i class="fa-solid fa-user-tie"></i></div>
+          <h3>Marketing managers</h3>
+          <p>Automate tedious tasks so you can focus on strategy.</p>
+        </div>
+        <div class="aud-card">
+          <div class="icon"><i class="fa-solid fa-building"></i></div>
+          <h3>Digital agencies</h3>
+          <p>Manage multiple clients and campaigns effortlessly.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <h2>What our users say</h2>
+      <div class="testimonial-cards">
+        <div class="testimonial">
+          <div class="rating">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-regular fa-star"></i>
+          </div>
+          <p class="comment">
+            “MarketBoost multiplied our sales within a month! The platform
+            does all the hard work while we focus on growing our brand.”
+          </p>
+          <span class="author">— Dilshod A.</span>
+        </div>
+        <div class="testimonial">
+          <div class="rating">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <p class="comment">
+            “I was skeptical at first but the automated orders and rating
+            boosts really work. My items now rank at the top on every search.”
+          </p>
+          <span class="author">— Sofia N.</span>
+        </div>
+        <div class="testimonial">
+          <div class="rating">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-regular fa-star"></i>
+          </div>
+          <p class="comment">
+            “Thanks to MarketBoost, our marketing team saved countless
+            hours. The analytics dashboard is clear and actionable.”
+          </p>
+          <span class="author">— Jamshid K.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Call to Action Section -->
+  <section class="cta" id="cta">
+    <div class="container">
+      <h2>Try it for free</h2>
+      <p>Experience the power of automated growth to the fullest.</p>
+      <a href="#" class="btn primary-btn">Start now</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-left">
+        <a href="#" class="logo">
+          <span class="logo-mark"></span>
+          <span class="logo-name">MarketBoost</span>
+        </a>
+        <p class="footer-desc">
+          MarketBoost provides smart automation tools for sellers on major
+          marketplaces. Improve ratings, increase sales, and simplify your
+          workflow today.
+        </p>
+      </div>
+      <div class="footer-right">
+        <div class="footer-links">
+          <h4>Company</h4>
+          <a href="#">About us</a>
+          <a href="#">Blog</a>
+          <a href="#">Careers</a>
+        </div>
+        <div class="footer-links">
+          <h4>Support</h4>
+          <a href="#">Help center</a>
+          <a href="#">Contact us</a>
+          <a href="#">Privacy Policy</a>
+        </div>
+        <div class="footer-links social">
+          <h4>Follow us</h4>
+          <div class="social-icons">
+            <a href="#"><i class="fa-brands fa-telegram"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="container copyright">
+      <p>© 2025 MarketBoost. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+
+</html>
